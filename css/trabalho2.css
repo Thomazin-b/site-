@@ -1,0 +1,134 @@
+*{
+  margin: 100;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: arial, sans-serif;
+    line-height: 1.6;
+    color: #09133D; 
+    background-color: #F9FAFB;
+}
+
+main{
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 2rem;
+}
+
+.formulario-section {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(9, 19, 61, 0.2);
+}
+
+.formulario-section h2{
+    color: #4C5A89; 
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+fieldset{
+    border: 2px double #09133D; 
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+legend{
+    font-weight: bold;
+    color: #4C5A89; 
+    padding: 0 0.5rem;
+}
+
+label{
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #09133D; 
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #9CA3AF; 
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9s;
+    background-color: #F9FAFB; 
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline: none;
+    border-color: #4C5A89; 
+    box-shadow: 0 0 5px rgba(76, 90, 137, 0.4); 
+}
+
+.radio-group, 
+.checkbox-group {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.radio-group input, 
+.checkbox-group input {
+    width: auto;
+    margin-right: 0.5rem;
+    margin-bottom: 0;
+}
+
+.radio-group label, 
+.checkbox-group label { 
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.botoes{
+    text-align: center;
+    margin-top: 2rem;
+}
+
+button{
+    background: linear-gradient(135deg, #4C5A89 0%, #09133D 100%); 
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 0 0.5rem;
+    transition: transform 0.2s;
+}
+
+button:hover{
+    transform: translateY(-2px);
+}
+
+button[type="reset"] {
+    background: #9CA3AF; 
+}
+
+footer{
+    background-color: #09133D; 
+    color: #F9FAFB; 
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 3rem;
+}
+
+.img-natalrn{
+    width: 1000px;
+    order: 10px solid black;
+border-radius: 15px;
+background-color:rgb(7, 36, 90);
+padding: 10px;
+margin: 10px;
+}
